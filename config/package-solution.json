@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "modern-stock-ticker-client-side-solution",
+    "id": "62ede530-eae5-43c2-9f73-cf6d5fd87c81",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "modern-stock-ticker description"
+      },
+      "longDescription": {
+        "default": "modern-stock-ticker description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "modern-stock-ticker Feature",
+        "description": "The feature that activates elements of the modern-stock-ticker solution.",
+        "id": "cecc6ddd-899b-4878-b13c-3096a15165c5",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/modern-stock-ticker.sppkg"
+  }
+}
